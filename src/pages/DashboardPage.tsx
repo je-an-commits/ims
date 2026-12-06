@@ -34,7 +34,7 @@ export function DashboardPage() {
     <div className="space-y-6">
       <PageHeader
         eyebrow={formatDate()}
-        title="Good day, brew-rats!"
+        title="Good day, Staff!"
         description="A quick look at stock health, low-stock alerts and today’s inventory activity."
         actions={
           <>
